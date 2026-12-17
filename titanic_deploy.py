@@ -27,7 +27,7 @@ parch = st.number_input("ادخل عدد المرافقين" , min_value=0 , max
 fare = st.number_input("ادخل سعر التذكرة" , min_value=0 )
 
 if st.button("توقع النجاه "):
-  input = { "Pclass" : [pclass],
+    input = { "Pclass" : [pclass],
             "Sex" : [sex] ,
            "Age" : [age] ,
            "SibSp" : [sibsp] ,
